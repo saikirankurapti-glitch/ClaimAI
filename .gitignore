@@ -1,0 +1,27 @@
+# Python
+backend/venv/
+backend/.env
+backend/.pytest_cache/
+backend/scratch/
+**/__pycache__/
+*.pyc
+
+# Node
+frontend/node_modules/
+frontend/playwright-report/
+frontend/test-results/
+frontend/dist/
+frontend/.vite/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDEs
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
