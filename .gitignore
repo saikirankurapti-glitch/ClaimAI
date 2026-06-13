@@ -13,10 +13,12 @@ frontend/test-results/
 frontend/dist/
 frontend/.vite/
 
-# Environment files
+# Environment & Key files
 .env
 .env.local
 .env.*.local
+service_account.json
+backend/service_account.json
 
 # IDEs
 .vscode/
